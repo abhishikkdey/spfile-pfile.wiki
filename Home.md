@@ -44,6 +44,10 @@ by default it is set true
 
 'create pfile from spfile;'
 
+# create spfile from pfile
+
+create spfile from pfile;
+
 
 
 
