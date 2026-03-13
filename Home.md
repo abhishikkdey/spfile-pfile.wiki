@@ -1,0 +1,19 @@
+# command to view the parameter
+
+'show parameter processes;'
+
+<img width="600" height="251" alt="image" src="https://github.com/user-attachments/assets/16cda8ff-99ea-4373-8f9d-35aea0e8f85d" />
+
+# parameter are of 2 types 1 static parameter and 2 dynamic parameter
+
+# how to check that change in parameter will take into effect immediately or need to bounce back the database
+
+'select name, ISSYS_MODIFIABLE from v$parameter;'
+
+select name, ISSYS_MODIFIABLE from v$parameter;
+
+'select name, ISSYS_MODIFIABLE from v$parameter where name='processes';'
+
+<img width="715" height="151" alt="image" src="https://github.com/user-attachments/assets/773274fc-3c66-40f6-b8d6-c78b177dd3b2" />
+
+
