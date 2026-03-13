@@ -10,7 +10,7 @@
 
 'select name, ISSYS_MODIFIABLE from v$parameter;'
 
-select name, ISSYS_MODIFIABLE from v$parameter;
+<img width="699" height="490" alt="image" src="https://github.com/user-attachments/assets/836696a0-87a6-4164-95a7-4bcb6a2d157b" />
 
 'select name, ISSYS_MODIFIABLE from v$parameter where name='processes';'
 
