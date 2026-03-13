@@ -48,6 +48,10 @@ by default it is set true
 
 create spfile from pfile;
 
+# create spfile from pfile
+
+create spfile='/u02/spfileorcl.ora' from pfile='/u01/app/oracle/product/19.0.0/dbhome_1/dbs';
+
 
 
 
