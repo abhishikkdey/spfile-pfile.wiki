@@ -36,6 +36,10 @@
 
 <img width="548" height="127" alt="image" src="https://github.com/user-attachments/assets/f4a4b2dc-e759-4568-94ee-116dddb37a54" />
 
+purpose Enables SQL tracing for performance diagnostics.
+- When set to TRUE, Oracle generates detailed trace files in the USER_DUMP_DEST directory. These files capture SQL execution statistics, waits, and resource usage.
+by default it is set true
+
 
 
 
