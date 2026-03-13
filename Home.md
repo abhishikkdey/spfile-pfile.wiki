@@ -25,6 +25,9 @@
 - If IMMEDIATE, it applies instantly to all sessions.
 - If DEFERRED, new sessions will use the new format, but current sessions won’t change until they reconnect.
 
+<img width="560" height="219" alt="image" src="https://github.com/user-attachments/assets/c4732f69-4d29-4206-8e2e-67a6b7bb7d0d" />
+
+
 
 
 
