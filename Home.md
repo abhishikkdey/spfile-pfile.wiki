@@ -32,6 +32,13 @@
 <img width="590" height="88" alt="image" src="https://github.com/user-attachments/assets/334462e1-e2ab-4f3b-9989-fb1550da1321" />
 
 
+'alter system set sql_trace=TRUE scope = both;'
+
+<img width="548" height="127" alt="image" src="https://github.com/user-attachments/assets/f4a4b2dc-e759-4568-94ee-116dddb37a54" />
+
+
+
+
 
 
 
