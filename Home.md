@@ -17,3 +17,15 @@
 <img width="715" height="151" alt="image" src="https://github.com/user-attachments/assets/773274fc-3c66-40f6-b8d6-c78b177dd3b2" />
 
 
+# change the processes from 300 to 400
+
+'alter system set processes=400 scope=spfile';
+
+- This will fail because processes has ISSYS_MODIFIABLE = FALSE (it requires restart).
+- If IMMEDIATE, it applies instantly to all sessions.
+- If DEFERRED, new sessions will use the new format, but current sessions won’t change until they reconnect.
+
+
+
+
+
