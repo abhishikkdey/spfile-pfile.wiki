@@ -27,6 +27,11 @@
 
 <img width="560" height="219" alt="image" src="https://github.com/user-attachments/assets/c4732f69-4d29-4206-8e2e-67a6b7bb7d0d" />
 
+'show parameter sql_trace;'
+
+<img width="590" height="88" alt="image" src="https://github.com/user-attachments/assets/334462e1-e2ab-4f3b-9989-fb1550da1321" />
+
+
 
 
 
